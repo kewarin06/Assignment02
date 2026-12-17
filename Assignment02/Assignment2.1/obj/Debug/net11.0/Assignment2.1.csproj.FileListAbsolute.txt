@@ -1,0 +1,16 @@
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\bin\Debug\net11.0\Assignment2.1.exe
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\bin\Debug\net11.0\Assignment2.1.deps.json
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\bin\Debug\net11.0\Assignment2.1.runtimeconfig.json
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\bin\Debug\net11.0\Assignment2.1.runtimeconfig.dev.json
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\bin\Debug\net11.0\Assignment2.1.dll
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\bin\Debug\net11.0\Assignment2.1.pdb
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\obj\Debug\net11.0\Assignment2.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\obj\Debug\net11.0\Assignment2.1.AssemblyInfoInputs.cache
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\obj\Debug\net11.0\Assignment2.1.AssemblyInfo.cs
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\obj\Debug\net11.0\Assignment2.1.csproj.CoreCompileInputs.cache
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\obj\Debug\net11.0\Assignment2.1.dll
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\obj\Debug\net11.0\refint\Assignment2.1.dll
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\obj\Debug\net11.0\Assignment2.1.pdb
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\obj\Debug\net11.0\Assignment2.1.genruntimeconfig.cache
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\obj\Debug\net11.0\ref\Assignment2.1.dll
+C:\Users\kewarin\Desktop\Assignment02\Assignment2.1\obj\Debug\net11.0\Assignme.D2BE5B1F.Up2Date
